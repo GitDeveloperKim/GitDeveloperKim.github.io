@@ -1,0 +1,6 @@
+# GitDeveloperKim.github.io
+
+BrainCaT 앱의 공개 페이지(GitHub Pages).
+
+- `/memory_game/privacy/` — 숫자 기억 챌린지 개인정보 처리방침 (원본: memory_game 저장소의 `PRIVACY_POLICY.md`)
+- `/app-ads.txt` — AdMob app-ads.txt
